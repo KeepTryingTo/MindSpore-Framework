@@ -1,15 +1,10 @@
 # MindSpore
 <p align = "center">
 	<a href = "https://www.mindspore.cn/"><img src = "https://img.shields.io/badge/MindSpore-mindspore_framework-00FFFF"/></a>
-
 	<a href = "https://www.mindspore.cn/mindformers/docs/zh-CN/stable/index.html"><img src = "https://img.shields.io/badge/mindformers-mindspore_framework-00FF00"/></a>
-
     <a href = "https://mindspore-lab.github.io/mindcv"><img src = "https://img.shields.io/badge/mindcv-mindspore_framework-33CCFF"/></a>
-
 	<a href = "https://mindnlp.readthedocs.io/"><img src = "https://img.shields.io/badge/mindnlp-mindspore_framework-6600FF"/></a>
-
 	<a href = "https://mindspore-lab.github.io/mindyolo"><img src = "https://img.shields.io/badge/mindyolo-mindspore_framework-66FFFF"/></a>
-
 	<a href = "https://mindspore-lab.github.io/mindocr"><img src = "https://img.shields.io/badge/mindocr-mindspore_framework-9900FF"/></a>
 </p>
 
@@ -37,7 +32,7 @@
 | **适用场景** | 学术实验、快速原型设计、前沿算法研究 | 传统工业界大规模生产环境、移动端部署 | 华为昇腾硬件生态、端边云一体化部署 | 企业 POC 快速验证、产业级算法开发与落地 |
 
 
-## MindNLP 特性对比 ##
+## MindNLP 特性对比
 
 
 |特性|MindNLP|PyTorch + HF|TensorFlow + HF|
@@ -54,7 +49,3 @@
 |设备管理 | 显式：`torch.device(...)` + `.to(device)` | 隐式/全局：`context.set_context(device_target=...)` |
 | 多卡/异构 | `DataParallel` / `DistributedDataParallel` | `set_auto_parallel_context` / `Model`封装 |
 | NPU 支持 | ×（需第三方扩展） | √ 原生支持华为 Ascend NPU |
-
-|中文|英文|
-|----|---|
-|利好|English|
