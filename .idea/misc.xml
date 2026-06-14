@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Black">
+    <option name="sdkName" value="Python 3.10 (py310) (4)" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="Remote Python 3.10.4 (sftp://ubuntu@10.16.110.157:22/home/ubuntu/Documents/KTG/yes/envs/mindspore_py310/bin/python)" project-jdk-type="Python SDK" />
+</project>
